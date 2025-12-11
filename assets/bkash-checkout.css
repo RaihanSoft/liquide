@@ -1,0 +1,445 @@
+/* bKash Checkout Styles */
+
+:root {
+  --bkash-pink: #e2136e;
+  --bkash-pink-dark: #c10e5c;
+  --success-green: #4caf50;
+  --border-color: #e0e0e0;
+  --text-dark: #212121;
+  --text-light: #757575;
+  --bg-light: #f5f5f5;
+}
+
+.bkash-checkout-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.checkout-wrapper {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* Header */
+.checkout-header {
+  background: linear-gradient(
+    135deg,
+    var(--bkash-pink) 0%,
+    var(--bkash-pink-dark) 100%
+  );
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.checkout-header h1 {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.checkout-header p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 14px;
+}
+
+/* Cart Summary */
+.cart-summary {
+  padding: 30px;
+  background: var(--bg-light);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.cart-summary h2 {
+  margin: 0 0 20px 0;
+  font-size: 20px;
+  color: var(--text-dark);
+}
+
+#cart-items-display {
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.cart-item-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+}
+
+.cart-item-details {
+  flex: 1;
+}
+
+.cart-item-title {
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 5px;
+}
+
+.cart-item-variant {
+  font-size: 13px;
+  color: var(--text-light);
+  margin-bottom: 5px;
+}
+
+.cart-item-quantity {
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.cart-item-price {
+  font-weight: 600;
+  color: var(--bkash-pink);
+  font-size: 16px;
+}
+
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+#cart-total-amount {
+  color: var(--bkash-pink);
+  font-size: 24px;
+}
+
+/* Customer Form */
+.customer-form-section {
+  padding: 30px;
+}
+
+.customer-form-section h2 {
+  margin: 0 0 25px 0;
+  font-size: 22px;
+  color: var(--text-dark);
+}
+
+.form-section {
+  margin-bottom: 30px;
+}
+
+.form-section h3 {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+  color: var(--text-dark);
+  font-weight: 600;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--bkash-pink);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: var(--text-dark);
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--bkash-pink);
+  box-shadow: 0 0 0 3px rgba(226, 19, 110, 0.1);
+}
+
+.form-group small {
+  display: block;
+  margin-top: 5px;
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+/* Payment Instructions */
+.payment-instructions {
+  background: linear-gradient(135deg, #fff5f9 0%, #ffe8f0 100%);
+  border: 2px solid var(--bkash-pink);
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.payment-instructions h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 20px 0;
+  color: var(--bkash-pink);
+  font-size: 18px;
+  border: none;
+  padding: 0;
+}
+
+.instruction-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.step {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.step-number {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  background: var(--bkash-pink);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-content strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--text-dark);
+}
+
+.step-content p {
+  margin: 0;
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+.bkash-number {
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  color: var(--bkash-pink) !important;
+  letter-spacing: 1px;
+  margin: 8px 0 !important;
+}
+
+.payment-amount {
+  font-size: 28px !important;
+  font-weight: 700 !important;
+  color: var(--success-green) !important;
+  margin: 8px 0 !important;
+}
+
+.copy-btn {
+  background: var(--bkash-pink);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.copy-btn:hover {
+  background: var(--bkash-pink-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(226, 19, 110, 0.3);
+}
+
+/* Transaction Section */
+.transaction-section {
+  background: #fff9e6;
+  border: 2px solid #ffc107;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* Submit Button */
+.submit-order-btn {
+  width: 100%;
+  background: linear-gradient(135deg, var(--success-green) 0%, #45a049 100%);
+  color: white;
+  border: none;
+  padding: 16px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.submit-order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+}
+
+.submit-order-btn:active {
+  transform: translateY(0);
+}
+
+.form-note {
+  text-align: center;
+  color: var(--text-light);
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+/* Trust Badges */
+.trust-badges {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 25px;
+  background: var(--bg-light);
+  border-top: 1px solid var(--border-color);
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+/* Empty Cart Message */
+.empty-cart-message {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-light);
+}
+
+.empty-cart-message svg {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 15px;
+  opacity: 0.3;
+}
+
+.empty-cart-message h3 {
+  margin: 0 0 10px 0;
+  color: var(--text-dark);
+}
+
+.empty-cart-message p {
+  margin: 0 0 20px 0;
+}
+
+.shop-now-btn {
+  display: inline-block;
+  background: var(--bkash-pink);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.shop-now-btn:hover {
+  background: var(--bkash-pink-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(226, 19, 110, 0.3);
+}
+
+/* Success Message */
+.success-message {
+  background: #e8f5e9;
+  border: 2px solid var(--success-green);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  display: none;
+}
+
+.success-message.show {
+  display: block;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-badges {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .checkout-header h1 {
+    font-size: 22px;
+  }
+
+  .bkash-number {
+    font-size: 20px !important;
+  }
+
+  .payment-amount {
+    font-size: 24px !important;
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "sections": {
+    "main": {
+      "type": "bkash-checkout-form",
+      "settings": {
+        "heading": "Complete Your Order",
+        "bkash_number": "01XXXXXXXXX",
+        "show_payment_instructions": true
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
